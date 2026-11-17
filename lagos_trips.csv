@@ -1,0 +1,13 @@
+trip_id,driver,location,trip_type,fare,duration,rating
+1,Driver A,Lekki,Standard,5000,25,5
+2,Driver B,Ikeja,Premium,8500,40,4
+3,Driver C,Yaba,Standard,3500,18,3
+4,Driver D,Ajah,Standard,4500,30,5
+5,Driver E,VI,Premium,9000,45,4
+6,Driver F,Ikeja,Standard,3000,15,5
+7,Driver G,Lekki,Premium,7500,35,4
+8,Driver H,Yaba,Standard,2500,12,3
+9,Driver I,Ajah,Premium,8000,38,5
+10,Driver J,VI,Standard,5500,28,4
+11,Driver K,Ikeja,Premium,7000,32,5
+12,Driver L,Lekki,Standard,4000,20,4
